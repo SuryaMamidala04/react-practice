@@ -1,0 +1,88 @@
+.tl-card {
+  background: #d8dce4;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.tl-housing {
+  background: #020617;
+  border: 2px solid #334155;
+  border-radius: 28px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tl-bulb {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  background: #1e293b;
+  opacity: 0.25;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tl-bulb.is-active {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.tl-bulb--red.is-active {
+  background: #ef4444;
+  box-shadow: 0 0 24px rgba(239, 68, 68, 0.8);
+}
+
+.tl-bulb--yellow.is-active {
+  background: #eab308;
+  box-shadow: 0 0 24px rgba(234, 179, 8, 0.8);
+}
+
+.tl-bulb--green.is-active {
+  background: #22c55e;
+  box-shadow: 0 0 24px rgba(34, 197, 94, 0.8);
+}
+
+.tl-status {
+  text-align: center;
+}
+
+.tl-status__action {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.tl-status__meta {
+  font-size: 0.875rem;
+  color: #535559;
+  margin-top: 4px;
+}
+
+.tl-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.tl-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.tl-btn:hover {
+  background: #334155;
+}
